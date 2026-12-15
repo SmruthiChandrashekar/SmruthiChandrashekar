@@ -1,5 +1,5 @@
 # About Me:
-# Hi, I'm Smruthi<br><br>I'm a final-year CSE (AI & ML) student in Bengaluru who builds RAG systems, LLM agents and the full-stack apps around them. I want to apply my technical and creative skills in an innovative environment while exploring and leveraging artificial intelligence to build smarter, impactful, and user-centric solutions.
+## Hi, I'm Smruthi<br><br>I'm a final-year CSE (AI & ML) student in Bengaluru who builds RAG systems, LLM agents and the full-stack apps around them. I want to apply my technical and creative skills in an innovative environment while exploring and leveraging artificial intelligence to build smarter, impactful, and user-centric solutions.
 
 
 ## 🌐 Socials:
